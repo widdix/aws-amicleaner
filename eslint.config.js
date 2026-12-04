@@ -11,8 +11,7 @@ export default defineConfig([{
   languageOptions: {
     globals: {
       ...globals.commonjs,
-      ...globals.node,
-      ...globals.mocha
+      ...globals.node
     },
     ecmaVersion: 2022,
   },
