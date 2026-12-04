@@ -1,3 +1,4 @@
+import {describe, it} from 'node:test';
 import assert from 'node:assert';
 import {mockClient} from 'aws-sdk-client-mock';
 import {fetchRegions, fetchInUseAMIIDs, fetchAMIs, deleteAMI} from '../lib.js';
