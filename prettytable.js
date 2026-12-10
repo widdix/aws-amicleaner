@@ -81,6 +81,7 @@ PrettyTable.prototype.toString = function () {
   var finalTable = '';
   var columnString = '| ';
   var rowString = '';
+  // eslint-disable-next-line no-useless-assignment
   var lengthDifference = '';
 
   // Draw a line based on the max width of each column and return
@@ -142,6 +143,7 @@ PrettyTable.prototype.print = function () {
 // Write the table string to the console as HTML table formats
 PrettyTable.prototype.html = function (attributes) {
   // If attributes provided, add them as inline properties, else create default table tag
+  // eslint-disable-next-line no-useless-assignment
   var htmlTable = '';
   if (typeof attributes == 'undefined') {
     htmlTable = '<table>';

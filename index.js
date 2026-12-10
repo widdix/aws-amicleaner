@@ -80,6 +80,7 @@ async function run({
     return;
   }
 
+  // eslint-disable-next-line no-useless-assignment
   let del = false;
   if (forceDelete === true) {
     del = true;
