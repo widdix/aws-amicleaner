@@ -118,11 +118,11 @@ To disable the defaults, run:
 aws-amicleaner --include-name 'amiprefix-*' --exclude-newest 0 --exclude-days 0 --no-exclude-in-use --no-verbose
 `
   });
-  parser.add_argument('--region', {dest: 'regions',  type: 'string', action: 'append', default: [], help: 'The AWS region, e.g. us-east-1, arg can be used more than once, wildcard * supported'});
-  parser.add_argument('--exclude-region', {dest: 'excludeRegions', type: 'string', action: 'append', default: [], help: 'Exclude AWS region(s) from the resolved set, e.g. me-central-1, arg can be used more than once, wildcard * supported'});
-  parser.add_argument('--include-name', {dest: 'includeName', type: 'string', help: 'The name that must be present, wildcard * supported'});
-  parser.add_argument('--include-tag-key', {dest: 'includeTagKey', type: 'string', help: 'The tag key that must be present'});
-  parser.add_argument('--include-tag-value', {dest: 'includeTagValue', type: 'string', help: 'The tag value (for the tag key) that must be present, wildcard * supported'});
+  parser.add_argument('--region', {dest: 'regions', action: 'append', default: [], help: 'The AWS region, e.g. us-east-1, arg can be used more than once, wildcard * supported'});
+  parser.add_argument('--exclude-region', {dest: 'excludeRegions', action: 'append', default: [], help: 'Exclude AWS region(s) from the resolved set, e.g. me-central-1, arg can be used more than once, wildcard * supported'});
+  parser.add_argument('--include-name', {dest: 'includeName', help: 'The name that must be present, wildcard * supported'});
+  parser.add_argument('--include-tag-key', {dest: 'includeTagKey', help: 'The tag key that must be present'});
+  parser.add_argument('--include-tag-value', {dest: 'includeTagValue', help: 'The tag value (for the tag key) that must be present, wildcard * supported'});
   parser.add_argument('--exclude-newest', {dest: 'excludeNewest', type: 'int', default: 5, help: 'Exclude the newest N AMIs'});
   parser.add_argument('--exclude-days', {dest: 'excludeDays', type: 'int', default: 7, help: 'Exclude AMIs from deletion that are younger than N days'});
   parser.add_argument('--exclude-in-use', {dest: 'excludeInUse', default: true, action: BooleanOptionalAction, help: 'Exclude AMIs from deletion that are in use by EC2 instances, Launch Configurations, and Launch Templates'});
